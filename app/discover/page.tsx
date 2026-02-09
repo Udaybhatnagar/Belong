@@ -253,7 +253,7 @@ export default function DiscoverPage() {
   const shareOnSocial = (platform: string) => {
     const text = `I found my place on Earth! 📍 ${placeInfo?.name}, ${placeInfo?.country}`
     const hashTag = '#BelongEarth #Discovery'
-    const url = 'https://belong.earth'
+    const url = 'https://belong-delta.vercel.app/'
 
     let shareUrl = ''
     switch (platform) {
@@ -449,7 +449,7 @@ export default function DiscoverPage() {
 
                       {/* CTA */}
                       <div className="pt-2">
-                        <p className="text-xs text-slate-300">Discover where you belong • belong.earth</p>
+                        <p className="text-xs text-slate-300">Discover where you belong </p>
                       </div>
                     </div>
                   </div>
